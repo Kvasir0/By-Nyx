@@ -13,12 +13,12 @@ By Nyx — коллекция модификаций, расширяющих в�
 
 | Модуль | Назначение | Статус |
 | :--- | :--- | :--- |
-| **Nyx Russian Localization** | Русский перевод интерфейса, предметов, существ и сюжетных диалогов с японского оригинала. Не требует других модулей By Nyx. | 0.2.7 RC |
+| **Nyx Russian Localization** | Русский перевод интерфейса, предметов, существ и сюжетных диалогов с японского оригинала. Не требует других модулей By Nyx. | 0.2.9 RC |
 | **By Nyx Installer** | Выбор, установка и обновление модулей. | Запланирован |
 
 ## Загрузка и установка
 
-**[Скачать русификатор отдельно — 0.2.7 RC](https://raw.githubusercontent.com/Kvasir0/By-Nyx/main/modules/russian-localization/Nyx_Russian_Localization_0.2.7_RC.zip)**
+**[Скачать русификатор отдельно — 0.2.9 RC](https://raw.githubusercontent.com/Kvasir0/By-Nyx/main/modules/russian-localization/Nyx_Russian_Localization_0.2.9_RC.zip)**
 
 Для Mad Island 0.6.0.16 beta и BepInEx 5 (предыдущие сборки проверялись с 5.4.23.5, Windows x64). Распакуйте ZIP в корневую папку игры при закрытой игре, затем выберите русский язык в настройках. Другие модули не требуются. Полная игровая приёмка версии RC ещё предстоит.
 
@@ -36,10 +36,10 @@ By Nyx — коллекция модификаций, расширяющих в�
 
 | Module | Purpose | Status |
 | :--- | :--- | :--- |
-| **Nyx Russian Localization** | Independent Russian translation of the interface, items, creatures and story dialogue from Japanese. | 0.2.7 RC |
+| **Nyx Russian Localization** | Independent Russian translation of the interface, items, creatures and story dialogue from Japanese. | 0.2.9 RC |
 | **By Nyx Installer** | Module selection, installation and updates. | Planned |
 
-**[Download the standalone Russian localization — 0.2.7 RC](https://raw.githubusercontent.com/Kvasir0/By-Nyx/main/modules/russian-localization/Nyx_Russian_Localization_0.2.7_RC.zip)**
+**[Download the standalone Russian localization — 0.2.9 RC](https://raw.githubusercontent.com/Kvasir0/By-Nyx/main/modules/russian-localization/Nyx_Russian_Localization_0.2.9_RC.zip)**
 
 For Mad Island 0.6.0.16 beta and BepInEx 5 (previous builds tested with 5.4.23.5 on Windows x64). With the game closed, extract the ZIP into the game directory, then select Русский in the game settings. No other modules are required. Full in-game acceptance of this RC is pending.
 
